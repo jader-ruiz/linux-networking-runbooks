@@ -16,7 +16,7 @@ El script `iniciar.sh` no permite ejecutarse y, al lanzarlo con `bash`, falla al
    * `iniciar.sh` tenía permisos `664` (`-rw-rw-r--`), sin bit de ejecución.
 
 ## Evidencia (Diagnóstico)
-![Diagnóstico de errores de permisos](screenshots/03-diagnostico-permisos.png)
+![Diagnóstico de errores de permisos](screenshots/03-diagnostico-permiso.png)
 
 ## Solución aplicada (principio de mínimo privilegio)
 En lugar de aplicar `chmod 777` (mala práctica de seguridad), se asignó el propietario y los permisos estrictamente necesarios:
